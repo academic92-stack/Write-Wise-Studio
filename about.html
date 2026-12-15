@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; Quality Standards — Write Wise Studio</title>
+  <meta name="description" content="Learn about Write Wise Studio's 5-stage academic quality assurance, specialist writers, subject disciplines, and FAQs." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#0a1220', 900: '#0f172a', 800: '#132238', 700: '#1e3352' },
+            ivory: '#faf8f5',
+            cream: '#f3efe8',
+            gold: { 400: '#e0ad48', 500: '#c8922d', 600: '#b17d1f' },
+            emerald: { 700: '#1b5e4b', 800: '#14493a' }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-ivory text-navy-900 antialiased">
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-40 border-b border-[#e5dfd5] bg-ivory/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center border border-gold-500/30">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif-display text-xl font-bold text-navy-900 block leading-none">Write Wise Studio</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate-500 font-semibold">Academic &amp; Career Craft</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="index.html" class="hover:text-navy-900 transition">Home</a>
+        <a href="services.html" class="hover:text-navy-900 transition">Services</a>
+        <a href="pricing.html" class="hover:text-navy-900 transition">Pricing</a>
+        <a href="about.html" class="text-navy-900 font-semibold border-b-2 border-gold-500 pb-0.5">About &amp; QA</a>
+        <a href="contact.html" class="hover:text-navy-900 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="hidden sm:inline-flex items-center rounded-lg bg-cream p-1 border border-[#e5dfd5] text-xs font-semibold">
+          <button type="button" data-currency-btn="USD" class="px-2.5 py-1 rounded-md transition">USD $</button>
+          <button type="button" data-currency-btn="LKR" class="px-2.5 py-1 rounded-md transition">LKR Rs</button>
+        </div>
+        <a href="order.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-semibold transition">
+          <span>Place an Order</span>
+          <span class="text-gold-400">&rarr;</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-[#e5dfd5] text-navy-900">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#e5dfd5] bg-ivory px-4 py-4 space-y-3">
+      <a href="index.html" class="block py-2 text-slate-700">Home</a>
+      <a href="services.html" class="block py-2 text-slate-700">Services</a>
+      <a href="pricing.html" class="block py-2 text-slate-700">Pricing</a>
+      <a href="about.html" class="block py-2 font-semibold text-navy-900">About &amp; QA</a>
+      <a href="contact.html" class="block py-2 text-slate-700">Contact</a>
+      <a href="order.html" class="block w-full text-center py-3 rounded-xl bg-gold-500 text-navy-950 font-bold">Start Your Order &rarr;</a>
+    </div>
+  </header>
+
+  <!-- Studio Story Hero -->
+  <section class="py-16 lg:py-20 bg-editorial-grid border-b border-[#e5dfd5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">About Write Wise Studio</span>
+        <h1 class="font-serif-display text-4xl sm:text-5xl font-bold text-navy-900 leading-tight">
+          Built by Researchers, Editors &amp; Career Strategists.
+        </h1>
+        <p class="text-slate-600 text-lg leading-relaxed">
+          Write Wise Studio was founded to bridge the gap between raw ideas and publication-grade clarity. Whether you are tackling a complex MBA case study, applying to a dream Master's program with a sharp SOP, or formatting a 100-page report, our team treats your work as our signature.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="order.html" class="px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white font-bold text-sm transition">Work With Us &rarr;</a>
+          <a href="services.html" class="px-6 py-3.5 rounded-xl border border-[#e5dfd5] bg-white hover:bg-cream text-navy-900 font-semibold text-sm transition">Browse All 9 Services</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="img-frame rounded-3xl overflow-hidden border border-[#e5dfd5] shadow-xl">
+          <img src="assets/images/about-team.jpg" alt="Write Wise Studio academic editorial team" class="w-full h-80 sm:h-96 object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-Stage Quality Assurance Pipeline -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Editorial Rigor</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-navy-900 mt-2">Our 5-Stage Quality Assurance Pipeline</h2>
+        <p class="text-slate-600 mt-2">No document leaves our studio without passing every editorial checkpoint below.</p>
+      </div>
+
+      <div class="grid md:grid-cols-5 gap-4">
+        <div class="p-6 rounded-2xl bg-ivory border border-[#e5dfd5]">
+          <span class="font-mono-num text-xs font-bold text-gold-600">STAGE 01</span>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900 mt-1">Rubric Deconstruction</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">We map every marking criterion, learning outcome, and word allocation before writing begins.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-ivory border border-[#e5dfd5]">
+          <span class="font-mono-num text-xs font-bold text-gold-600">STAGE 02</span>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900 mt-1">Literature Research</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Sourcing current peer-reviewed journals, industry reports, and verified empirical evidence.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-ivory border border-[#e5dfd5]">
+          <span class="font-mono-num text-xs font-bold text-gold-600">STAGE 03</span>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900 mt-1">Structured Drafting</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Critical argumentation, clear visual tables/slides, and tailored academic or executive voice.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-ivory border border-[#e5dfd5]">
+          <span class="font-mono-num text-xs font-bold text-gold-600">STAGE 04</span>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900 mt-1">Editorial Polish</h3>
+          <p class="text-xs text-slate-600 mt-2 leading-relaxed">Line-by-line proofreading, transition tightening, and exact APA / Harvard / IEEE formatting.</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-navy-900 text-white border border-navy-800">
+          <span class="font-mono-num text-xs font-bold text-gold-400">STAGE 05</span>
+          <h3 class="font-serif-display text-lg font-bold mt-1">Originality Audit</h3>
+          <p class="text-xs text-slate-300 mt-2 leading-relaxed">Final similarity screening, citation cross-check, and early client delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subject Disciplines -->
+  <section class="py-16 bg-cream border-y border-[#e5dfd5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h2 class="font-serif-display text-3xl font-bold text-navy-900">Subject Disciplines We Cover</h2>
+        <p class="text-slate-600 mt-2 text-sm">Specialist writers across undergraduate, postgraduate, and professional domains.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+        <div class="bg-white p-5 rounded-2xl border border-[#e5dfd5]">
+          <strong class="text-navy-900 block mb-1">Business &amp; Management</strong>
+          <span class="text-slate-600 text-xs">Strategy, Marketing, HR, Supply Chain, Finance, Accounting, MBA</span>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-[#e5dfd5]">
+          <strong class="text-navy-900 block mb-1">Computing &amp; Engineering</strong>
+          <span class="text-slate-600 text-xs">Software Engineering, Data Science, AI, Cybersecurity, Civil &amp; Mechanical</span>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-[#e5dfd5]">
+          <strong class="text-navy-900 block mb-1">Healthcare &amp; Life Sciences</strong>
+          <span class="text-slate-600 text-xs">Nursing, Public Health, Psychology, Biotechnology, Clinical Case Studies</span>
+        </div>
+        <div class="bg-white p-5 rounded-2xl border border-[#e5dfd5]">
+          <strong class="text-navy-900 block mb-1">Law, Arts &amp; Admissions</strong>
+          <span class="text-slate-600 text-xs">Commercial Law, Education, Tourism, Hospitality, SOPs &amp; Executive CVs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full FAQ Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Frequently Asked Questions</span>
+        <h2 class="font-serif-display text-3xl font-bold text-navy-900 mt-2">Answers Before You Order</h2>
+      </div>
+      <div id="full-faq-list" class="space-y-3">
+        <!-- Populated from js/data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>&copy; <span data-current-year>2026</span> Write Wise Studio. All rights reserved.</p>
+      <div class="flex flex-wrap gap-5 text-slate-400">
+        <a href="index.html" class="hover:text-gold-400">Home</a>
+        <a href="services.html" class="hover:text-gold-400">Services</a>
+        <a href="pricing.html" class="hover:text-gold-400">Pricing</a>
+        <a href="order.html" class="hover:text-gold-400">Place Order</a>
+        <a href="contact.html" class="hover:text-gold-400">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const list = document.getElementById("full-faq-list");
+      if (list && window.WWS_FAQS) {
+        list.innerHTML = window.WWS_FAQS.map((f, i) => `
+          <div class="faq-item ${i === 0 ? "open" : ""} rounded-2xl border border-[#e5dfd5] bg-ivory overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-navy-900 hover:bg-cream/60 transition">
+              <span>${f.q}</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner px-6 pb-4 text-sm text-slate-600 leading-relaxed">${f.a}</div>
+            </div>
+          </div>
+        `).join("");
+      }
+    });
+  </script>
+</body>
+</html>

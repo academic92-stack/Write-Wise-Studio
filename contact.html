@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Write Wise Studio</title>
+  <meta name="description" content="Contact Write Wise Studio via WhatsApp, Email, or inquiry form for custom quotes, urgent deadlines, and bundle requests." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#0a1220', 900: '#0f172a', 800: '#132238', 700: '#1e3352' },
+            ivory: '#faf8f5',
+            cream: '#f3efe8',
+            gold: { 400: '#e0ad48', 500: '#c8922d', 600: '#b17d1f' },
+            emerald: { 700: '#1b5e4b', 800: '#14493a' }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-ivory text-navy-900 antialiased">
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-40 border-b border-[#e5dfd5] bg-ivory/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center border border-gold-500/30">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif-display text-xl font-bold text-navy-900 block leading-none">Write Wise Studio</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate-500 font-semibold">Academic &amp; Career Craft</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="index.html" class="hover:text-navy-900 transition">Home</a>
+        <a href="services.html" class="hover:text-navy-900 transition">Services</a>
+        <a href="pricing.html" class="hover:text-navy-900 transition">Pricing</a>
+        <a href="about.html" class="hover:text-navy-900 transition">About &amp; QA</a>
+        <a href="contact.html" class="text-navy-900 font-semibold border-b-2 border-gold-500 pb-0.5">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="order.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-semibold transition">
+          <span>Place an Order</span>
+          <span class="text-gold-400">&rarr;</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-[#e5dfd5] text-navy-900">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#e5dfd5] bg-ivory px-4 py-4 space-y-3">
+      <a href="index.html" class="block py-2 text-slate-700">Home</a>
+      <a href="services.html" class="block py-2 text-slate-700">Services</a>
+      <a href="pricing.html" class="block py-2 text-slate-700">Pricing</a>
+      <a href="about.html" class="block py-2 text-slate-700">About &amp; QA</a>
+      <a href="contact.html" class="block py-2 font-semibold text-navy-900">Contact</a>
+      <a href="order.html" class="block w-full text-center py-3 rounded-xl bg-gold-500 text-navy-950 font-bold">Start Your Order &rarr;</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-oxford-hero text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Direct Client Support</span>
+      <h1 class="font-serif-display text-4xl sm:text-5xl font-bold mt-2">Talk Directly With Our Order Desk</h1>
+      <p class="text-slate-300 mt-3 text-lg">Have a complex rubric, bulk project, or urgent deadline? Message us anytime and get a clear response within 15 minutes.</p>
+    </div>
+  </section>
+
+  <!-- Contact Grid -->
+  <section class="py-16 bg-editorial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+
+      <!-- Left Contact Cards -->
+      <div class="lg:col-span-5 space-y-5">
+        <div class="bg-white rounded-3xl p-7 border border-[#e5dfd5]">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Fastest Channel</span>
+          <h2 class="font-serif-display text-2xl font-bold text-navy-900 mt-1">WhatsApp Order Desk</h2>
+          <p class="text-sm text-slate-600 mt-2">Share PDFs, rubrics, and deadlines directly with our coordinator.</p>
+          <div class="mt-4 font-mono-num text-lg font-bold text-navy-900">+94 77 000 0000</div>
+          <a id="contact-wa-direct" href="#" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold transition">
+            Chat on WhatsApp &rarr;
+          </a>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border border-[#e5dfd5]">
+          <span class="text-xs font-bold uppercase tracking-wider text-gold-600">Email &amp; Attachments</span>
+          <h2 class="font-serif-display text-2xl font-bold text-navy-900 mt-1">Direct Email</h2>
+          <p class="text-sm text-slate-600 mt-2">Best for multi-file university briefs, dissertation drafts, and CV reviews.</p>
+          <a href="mailto:orders@writewisestudio.com" class="mt-3 block font-mono-num text-base font-bold text-navy-800 hover:text-gold-600">orders@writewisestudio.com</a>
+          <p class="text-xs text-slate-500 mt-3">Desk Hours: Daily 8:00 AM – 11:30 PM (IST) · 24/7 Urgent Support</p>
+        </div>
+      </div>
+
+      <!-- Right Inquiry Form -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-9 border border-[#e5dfd5] shadow-sm">
+        <h2 class="font-serif-display text-2xl font-bold text-navy-900">Send a Quick Inquiry</h2>
+        <p class="text-sm text-slate-600 mt-1 mb-6">Ask about turnaround, bundle discounts, or sample structure before placing your order.</p>
+
+        <form id="contact-inquiry-form" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="inq-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Your Name *</label>
+              <input id="inq-name" type="text" required placeholder="Full name" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+            </div>
+            <div>
+              <label for="inq-contact" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email or WhatsApp *</label>
+              <input id="inq-contact" type="text" required placeholder="you@example.com / +94..." class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label for="inq-service" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Service Interested In</label>
+            <select id="inq-service" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none">
+              <option value="General Inquiry">General Inquiry / Bundle Quote</option>
+              <option value="Assignments">Assignments</option>
+              <option value="Case Studies">Case Studies</option>
+              <option value="Reports">Reports</option>
+              <option value="Presentations">Presentations</option>
+              <option value="CVs">CVs &amp; Resumes</option>
+              <option value="SOPs">SOPs (Statements of Purpose)</option>
+              <option value="Proofreading">Proofreading</option>
+              <option value="Editing">Editing</option>
+              <option value="Formatting">Formatting</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="inq-message" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Message *</label>
+            <textarea id="inq-message" rows="4" required placeholder="Tell us about your project, deadline, or question..." class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none"></textarea>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-2">
+            <button type="submit" class="px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white font-bold text-sm transition">
+              Send Inquiry via Email &rarr;
+            </button>
+            <button id="inq-whatsapp-btn" type="button" class="px-6 py-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm transition">
+              Send via WhatsApp
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>&copy; <span data-current-year>2026</span> Write Wise Studio. All rights reserved.</p>
+      <div class="flex flex-wrap gap-5 text-slate-400">
+        <a href="index.html" class="hover:text-gold-400">Home</a>
+        <a href="services.html" class="hover:text-gold-400">Services</a>
+        <a href="pricing.html" class="hover:text-gold-400">Pricing</a>
+        <a href="order.html" class="hover:text-gold-400">Place Order</a>
+        <a href="about.html" class="hover:text-gold-400">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const waDirect = document.getElementById("contact-wa-direct");
+      if (waDirect) {
+        waDirect.href = window.buildWhatsAppUrl("Hi Write Wise Studio! I would like to inquire about an academic/career writing service.");
+      }
+
+      const form = document.getElementById("contact-inquiry-form");
+      const waBtn = document.getElementById("inq-whatsapp-btn");
+
+      function getInquiryText() {
+        const name = document.getElementById("inq-name").value.trim();
+        const contact = document.getElementById("inq-contact").value.trim();
+        const svc = document.getElementById("inq-service").value;
+        const msg = document.getElementById("inq-message").value.trim();
+        return `INQUIRY — WRITE WISE STUDIO\nName: ${name}\nReply To: ${contact}\nService: ${svc}\nMessage:\n${msg}`;
+      }
+
+      if (form) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const svc = document.getElementById("inq-service").value;
+          window.location.href = window.buildMailtoUrl(`Inquiry: ${svc} — Write Wise Studio`, getInquiryText());
+          window.showToast("Opening your email app with your inquiry!");
+        });
+      }
+
+      if (waBtn) {
+        waBtn.addEventListener("click", () => {
+          const name = document.getElementById("inq-name").value.trim();
+          const msg = document.getElementById("inq-message").value.trim();
+          if (!name || !msg) {
+            window.showToast("Please enter your name and message first.", "error");
+            return;
+          }
+          window.open(window.buildWhatsAppUrl(getInquiryText()), "_blank", "noopener");
+          window.showToast("Opening WhatsApp with your inquiry!");
+        });
+      }
+    });
+  </script>
+</body>
+</html>

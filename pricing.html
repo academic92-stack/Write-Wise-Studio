@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing &amp; Quote Estimator — Write Wise Studio</title>
+  <meta name="description" content="Transparent pricing for assignments, case studies, reports, presentations, CVs, SOPs, proofreading, editing, and formatting in USD and LKR." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#0a1220', 900: '#0f172a', 800: '#132238', 700: '#1e3352' },
+            ivory: '#faf8f5',
+            cream: '#f3efe8',
+            gold: { 400: '#e0ad48', 500: '#c8922d', 600: '#b17d1f' },
+            emerald: { 700: '#1b5e4b', 800: '#14493a' }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-ivory text-navy-900 antialiased">
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-40 border-b border-[#e5dfd5] bg-ivory/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center border border-gold-500/30">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif-display text-xl font-bold text-navy-900 block leading-none">Write Wise Studio</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate-500 font-semibold">Academic &amp; Career Craft</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="index.html" class="hover:text-navy-900 transition">Home</a>
+        <a href="services.html" class="hover:text-navy-900 transition">Services</a>
+        <a href="pricing.html" class="text-navy-900 font-semibold border-b-2 border-gold-500 pb-0.5">Pricing</a>
+        <a href="about.html" class="hover:text-navy-900 transition">About &amp; QA</a>
+        <a href="contact.html" class="hover:text-navy-900 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="inline-flex items-center rounded-lg bg-cream p-1 border border-[#e5dfd5] text-xs font-semibold">
+          <button type="button" data-currency-btn="USD" class="px-2.5 py-1 rounded-md transition">USD $</button>
+          <button type="button" data-currency-btn="LKR" class="px-2.5 py-1 rounded-md transition">LKR Rs</button>
+        </div>
+        <a href="order.html" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-semibold transition">
+          <span>Place an Order</span>
+          <span class="text-gold-400">&rarr;</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-[#e5dfd5] text-navy-900">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#e5dfd5] bg-ivory px-4 py-4 space-y-3">
+      <a href="index.html" class="block py-2 text-slate-700">Home</a>
+      <a href="services.html" class="block py-2 text-slate-700">Services</a>
+      <a href="pricing.html" class="block py-2 font-semibold text-navy-900">Pricing</a>
+      <a href="about.html" class="block py-2 text-slate-700">About &amp; QA</a>
+      <a href="contact.html" class="block py-2 text-slate-700">Contact</a>
+      <a href="order.html" class="block w-full text-center py-3 rounded-xl bg-gold-500 text-navy-950 font-bold">Start Your Order &rarr;</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-oxford-hero text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-start lg:items-end justify-between gap-6">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Transparent Rate Structure</span>
+        <h1 class="font-serif-display text-4xl sm:text-5xl font-bold mt-2">
+          Clear Pricing. Zero Surprise Fees.
+        </h1>
+        <p class="text-slate-300 mt-3 text-lg">
+          Switch between <strong class="text-white">USD ($)</strong> and <strong class="text-white">LKR (Rs.)</strong> anytime. Every order includes formatting, title page, bibliography, and 14 days of free revisions.
+        </p>
+      </div>
+      <a href="order.html" class="px-6 py-3.5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-lg transition shrink-0">
+        Lock In Your Quote &rarr;
+      </a>
+    </div>
+  </section>
+
+  <!-- Interactive Estimator + Free Inclusions -->
+  <section class="py-16 bg-editorial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-8 items-start">
+      <!-- Estimator -->
+      <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-9 border border-[#e5dfd5] shadow-sm">
+        <h2 class="font-serif-display text-2xl font-bold text-navy-900">Calculate Your Exact Estimate</h2>
+        <p class="text-sm text-slate-600 mt-1 mb-6">Adjust service type, academic tier, volume, and deadline.</p>
+
+        <form id="quick-estimator-form" class="space-y-5">
+          <div>
+            <label for="qe-service" class="block text-sm font-semibold text-navy-900 mb-1.5">1. Choose Service</label>
+            <select id="qe-service" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none"></select>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="qe-level" class="block text-sm font-semibold text-navy-900 mb-1.5">2. Academic / Career Level</label>
+              <select id="qe-level" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none"></select>
+            </div>
+            <div>
+              <label for="qe-urgency" class="block text-sm font-semibold text-navy-900 mb-1.5">3. Turnaround Deadline</label>
+              <select id="qe-urgency" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none"></select>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between text-sm mb-2">
+              <label id="qe-units-label" for="qe-units" class="font-semibold text-navy-900">Pages (275 words/page)</label>
+              <span id="qe-units-value" class="font-mono-num font-bold text-navy-800">4 pages</span>
+            </div>
+            <input id="qe-units" type="range" min="1" max="40" value="4" class="wws-range w-full" />
+          </div>
+
+          <div class="pt-5 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="block text-xs uppercase tracking-wider text-slate-500 font-semibold">Estimated Investment</span>
+              <span id="qe-price" class="font-mono-num text-3xl font-bold text-navy-900">$56</span>
+            </div>
+            <a id="qe-order-link" href="order.html" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-navy-800 hover:bg-gold-500 hover:text-navy-950 text-white font-bold shadow-md transition">
+              <span>Order With This Quote</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </form>
+      </div>
+
+      <!-- Free Inclusions & Bundles -->
+      <div class="lg:col-span-5 space-y-6">
+        <div class="bg-navy-900 text-white rounded-3xl p-7">
+          <span class="text-xs font-bold uppercase tracking-wider text-gold-400">Complimentary With Every Order</span>
+          <h3 class="font-serif-display text-2xl font-bold mt-1.5 mb-5">Included at Zero Extra Cost</h3>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li class="flex items-center justify-between pb-2.5 border-b border-white/10">
+              <span>Formatted Cover / Title Page</span>
+              <span class="text-emerald-300 font-bold">FREE</span>
+            </li>
+            <li class="flex items-center justify-between pb-2.5 border-b border-white/10">
+              <span>Bibliography &amp; In-Text Referencing</span>
+              <span class="text-emerald-300 font-bold">FREE</span>
+            </li>
+            <li class="flex items-center justify-between pb-2.5 border-b border-white/10">
+              <span>Originality &amp; Plagiarism Screening</span>
+              <span class="text-emerald-300 font-bold">FREE</span>
+            </li>
+            <li class="flex items-center justify-between pb-2.5 border-b border-white/10">
+              <span>Outline &amp; Table of Contents (Reports)</span>
+              <span class="text-emerald-300 font-bold">FREE</span>
+            </li>
+            <li class="flex items-center justify-between">
+              <span>14-Day Revision Guarantee</span>
+              <span class="text-emerald-300 font-bold">FREE</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-7 border border-[#e5dfd5]">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Popular Package</span>
+          <h3 class="font-serif-display text-xl font-bold text-navy-900 mt-1">Study Abroad Application Bundle</h3>
+          <p class="text-sm text-slate-600 mt-2">Order your <strong>SOP + Academic CV</strong> together and ask for our 15% bundle discount on the Order page.</p>
+          <a href="order.html?service=sops" class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600">
+            Order Admissions Bundle &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full 9-Service Rate Table -->
+  <section class="py-16 bg-white border-t border-[#e5dfd5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8">
+        <h2 class="font-serif-display text-3xl font-bold text-navy-900">Base Rate Card Across All 9 Services</h2>
+        <p class="text-slate-600 mt-1">Base rates reflect Standard Undergraduate / 7-day turnaround. Click any row to start an order.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-[#e5dfd5]">
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-cream text-xs uppercase tracking-wider text-slate-600">
+            <tr>
+              <th class="py-4 px-5 font-bold">Service</th>
+              <th class="py-4 px-5 font-bold">Category</th>
+              <th class="py-4 px-5 font-bold">Pricing Unit</th>
+              <th class="py-4 px-5 font-bold">Turnaround</th>
+              <th class="py-4 px-5 font-bold">Starting Rate</th>
+              <th class="py-4 px-5 font-bold text-right">Action</th>
+            </tr>
+          </thead>
+          <tbody id="rate-table-body" class="divide-y divide-[#e5dfd5] text-sm">
+            <!-- Populated from js/data.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>&copy; <span data-current-year>2026</span> Write Wise Studio. All rights reserved.</p>
+      <div class="flex flex-wrap gap-5 text-slate-400">
+        <a href="index.html" class="hover:text-gold-400">Home</a>
+        <a href="services.html" class="hover:text-gold-400">Services</a>
+        <a href="pricing.html" class="hover:text-gold-400">Pricing</a>
+        <a href="order.html" class="hover:text-gold-400">Place Order</a>
+        <a href="about.html" class="hover:text-gold-400">About</a>
+        <a href="contact.html" class="hover:text-gold-400">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const tbody = document.getElementById("rate-table-body");
+      const paramSvc = new URLSearchParams(window.location.search).get("service");
+      const qeSvc = document.getElementById("qe-service");
+      if (paramSvc && qeSvc && window.WWS_SERVICES.some((s) => s.id === paramSvc)) {
+        qeSvc.value = paramSvc;
+        qeSvc.dispatchEvent(new Event("change"));
+      }
+
+      function renderTable() {
+        if (!tbody || !window.WWS_SERVICES) return;
+        tbody.innerHTML = window.WWS_SERVICES.map((s) => `
+          <tr class="hover:bg-ivory/70 transition">
+            <td class="py-4 px-5 font-bold text-navy-900">${s.name}</td>
+            <td class="py-4 px-5 text-slate-600">${s.categoryLabel}</td>
+            <td class="py-4 px-5 text-slate-600">${s.unitLabel}</td>
+            <td class="py-4 px-5 text-emerald-700 font-medium">${s.turnaround}</td>
+            <td class="py-4 px-5 font-mono-num font-bold text-navy-900">${window.formatPrice(s.basePriceUsd)}</td>
+            <td class="py-4 px-5 text-right">
+              <a href="order.html?service=${s.id}" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-navy-800 hover:bg-gold-500 hover:text-navy-950 text-white text-xs font-bold transition">Order &rarr;</a>
+            </td>
+          </tr>
+        `).join("");
+      }
+
+      renderTable();
+      document.addEventListener("wws:currencyChanged", renderTable);
+    });
+  </script>
+</body>
+</html>

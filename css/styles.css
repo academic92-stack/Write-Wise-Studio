@@ -1,0 +1,179 @@
+/* ==========================================================================
+   Write Wise Studio — Custom Editorial Design System
+   Static CSS layer complementing Tailwind CSS CDN
+   ========================================================================== */
+
+:root {
+  --ink-navy: #0f172a;
+  --oxford-navy: #132238;
+  --slate-ink: #475569;
+  --warm-ivory: #faf8f5;
+  --paper-cream: #f3efe8;
+  --burnished-gold: #c8922d;
+  --gold-hover: #b17d1f;
+  --emerald-trust: #1b5e4b;
+  --border-sand: #e5dfd5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--warm-ivory);
+  color: var(--ink-navy);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-display {
+  font-family: 'Fraunces', Georgia, Cambria, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural grid texture for light editorial sections */
+.bg-editorial-grid {
+  background-color: var(--warm-ivory);
+  background-image:
+    linear-gradient(to right, rgba(19, 34, 56, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(19, 34, 56, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Deep Oxford hero surface with subtle radial warmth */
+.bg-oxford-hero {
+  background-color: #0e192b;
+  background-image:
+    radial-gradient(circle at 82% 20%, rgba(200, 146, 45, 0.16), transparent 42%),
+    radial-gradient(circle at 12% 85%, rgba(27, 94, 75, 0.14), transparent 40%);
+}
+
+/* Glass sticky header transition */
+.site-header {
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.site-header.scrolled {
+  background-color: rgba(250, 248, 245, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 30px -12px rgba(15, 23, 42, 0.12);
+  border-bottom-color: var(--border-sand);
+}
+
+/* Card hover elevation */
+.editorial-card {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.28s ease;
+}
+
+.editorial-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -18px rgba(15, 23, 42, 0.14);
+  border-color: rgba(200, 146, 45, 0.55);
+}
+
+/* Image zoom hover inside editorial frames */
+.img-frame img {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.img-frame:hover img {
+  transform: scale(1.035);
+}
+
+/* Accordion smooth reveal */
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+
+.faq-item.open .faq-answer {
+  grid-template-rows: 1fr;
+}
+
+.faq-answer-inner {
+  overflow: hidden;
+}
+
+.faq-chevron {
+  transition: transform 0.25s ease;
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* Custom range slider */
+input[type="range"].wws-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #e2dcd0;
+  outline: none;
+}
+
+input[type="range"].wws-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--oxford-navy);
+  border: 3px solid var(--burnished-gold);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.25);
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].wws-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+}
+
+input[type="range"].wws-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--oxford-navy);
+  border: 3px solid var(--burnished-gold);
+  cursor: pointer;
+}
+
+/* Toast notification */
+.wws-toast {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+}
+
+/* Subtle pulse for live availability dot */
+@keyframes softPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.25);
+  }
+}
+
+.live-dot {
+  animation: softPulse 2.2s infinite ease-in-out;
+}
+
+/* Print receipt support on Order page */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}

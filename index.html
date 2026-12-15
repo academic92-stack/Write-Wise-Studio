@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Write Wise Studio — Academic Writing, Career & Editorial Services</title>
+  <meta name="description" content="Write Wise Studio delivers custom assignments, case studies, reports, presentations, CVs, SOPs, proofreading, editing, and formatting with guaranteed originality and on-time delivery." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#0a1220', 900: '#0f172a', 800: '#132238', 700: '#1e3352' },
+            ivory: '#faf8f5',
+            cream: '#f3efe8',
+            gold: { 400: '#e0ad48', 500: '#c8922d', 600: '#b17d1f' },
+            emerald: { 700: '#1b5e4b', 800: '#14493a' }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-ivory text-navy-900 antialiased selection:bg-gold-500/20 selection:text-navy-900">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-950 text-slate-300 text-xs py-2 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-emerald-300 font-medium">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 live-dot"></span>
+          Writers &amp; Editors Online Now
+        </span>
+        <span class="hidden sm:inline text-slate-500">|</span>
+        <span class="hidden sm:inline text-slate-300">24/7 Urgent Deadline Desk · 100% Confidential</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="order.html?urgency=24h" class="text-gold-400 hover:text-gold-300 font-medium transition">Need it in 24h? Express Order &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="site-header sticky top-0 z-40 border-b border-transparent bg-ivory/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="h-10 w-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center shadow-sm border border-gold-500/30 group-hover:bg-navy-900 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif-display text-xl font-bold tracking-tight text-navy-900 block leading-none">Write Wise Studio</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate-500 font-semibold">Academic &amp; Career Craft</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="index.html" class="text-navy-900 font-semibold border-b-2 border-gold-500 pb-0.5">Home</a>
+        <a href="services.html" class="hover:text-navy-900 transition">Services</a>
+        <a href="pricing.html" class="hover:text-navy-900 transition">Pricing</a>
+        <a href="about.html" class="hover:text-navy-900 transition">About &amp; QA</a>
+        <a href="contact.html" class="hover:text-navy-900 transition">Contact</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-3">
+        <!-- Currency Switcher -->
+        <div class="hidden sm:inline-flex items-center rounded-lg bg-cream p-1 border border-[#e5dfd5] text-xs font-semibold">
+          <button type="button" data-currency-btn="USD" class="px-2.5 py-1 rounded-md transition">USD $</button>
+          <button type="button" data-currency-btn="LKR" class="px-2.5 py-1 rounded-md transition">LKR Rs</button>
+        </div>
+
+        <a href="order.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-semibold shadow-md shadow-navy-900/10 transition">
+          <span>Place an Order</span>
+          <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-[#e5dfd5] text-navy-900 hover:bg-cream">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#e5dfd5] bg-ivory px-4 py-4 space-y-3">
+      <div class="flex items-center justify-between pb-2 border-b border-[#e5dfd5]">
+        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Currency</span>
+        <div class="inline-flex items-center rounded-lg bg-cream p-1 border border-[#e5dfd5] text-xs font-semibold">
+          <button type="button" data-currency-btn="USD" class="px-2.5 py-1 rounded-md transition">USD $</button>
+          <button type="button" data-currency-btn="LKR" class="px-2.5 py-1 rounded-md transition">LKR Rs</button>
+        </div>
+      </div>
+      <a href="index.html" class="block py-2 font-semibold text-navy-900">Home</a>
+      <a href="services.html" class="block py-2 text-slate-700 hover:text-navy-900">Services (All 9)</a>
+      <a href="pricing.html" class="block py-2 text-slate-700 hover:text-navy-900">Pricing &amp; Estimator</a>
+      <a href="about.html" class="block py-2 text-slate-700 hover:text-navy-900">About &amp; Quality Assurance</a>
+      <a href="contact.html" class="block py-2 text-slate-700 hover:text-navy-900">Contact Us</a>
+      <a href="order.html" class="block w-full text-center py-3 rounded-xl bg-gold-500 text-navy-950 font-bold">Start Your Order &rarr;</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="bg-oxford-hero text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold tracking-wide text-gold-400">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <span>Trusted by 3,400+ University &amp; Postgraduate Scholars</span>
+          </div>
+
+          <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-[3.5rem] font-bold leading-[1.1] tracking-tight">
+            Academic Excellence, <span class="text-gold-400">Crafted to Distinction.</span>
+          </h1>
+
+          <p class="text-lg text-slate-300 leading-relaxed max-w-2xl">
+            From rubric-driven <strong class="text-white font-semibold">assignments, case studies, and reports</strong> to standout <strong class="text-white font-semibold">SOPs, ATS CVs, presentations, proofreading, editing, and formatting</strong> — Write Wise Studio delivers original, deadline-guaranteed work tailored to your exact brief.
+          </p>
+
+          <!-- CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a href="order.html" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-base shadow-lg shadow-gold-500/20 transition">
+              <span>Order Now &amp; Lock Your Deadline</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="services.html" class="inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base transition">
+              <span>Explore All 9 Services</span>
+            </a>
+          </div>
+
+          <!-- Trust Metrics Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/15">
+            <div>
+              <div class="font-mono-num text-2xl font-bold text-white">100%</div>
+              <div class="text-xs text-slate-400 mt-0.5">Original &amp; Custom Written</div>
+            </div>
+            <div>
+              <div class="font-mono-num text-2xl font-bold text-gold-400">4.9 / 5</div>
+              <div class="text-xs text-slate-400 mt-0.5">Client Satisfaction</div>
+            </div>
+            <div>
+              <div class="font-mono-num text-2xl font-bold text-white">99.2%</div>
+              <div class="text-xs text-slate-400 mt-0.5">On-Time Delivery</div>
+            </div>
+            <div>
+              <div class="font-mono-num text-2xl font-bold text-emerald-300">14 Days</div>
+              <div class="text-xs text-slate-400 mt-0.5">Free Revisions Included</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Hero Editorial Visual + Instant Quote Card -->
+        <div class="lg:col-span-5 space-y-5">
+          <!-- Bespoke Hero Image -->
+          <div class="img-frame rounded-2xl overflow-hidden border border-white/15 shadow-2xl relative">
+            <img src="assets/images/hero-studio.jpg" alt="Write Wise Studio academic research desk" class="w-full h-56 sm:h-64 object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+            <div class="absolute bottom-3 left-4 right-4 flex items-center justify-between text-xs">
+              <span class="px-2.5 py-1 rounded-md bg-navy-950/80 backdrop-blur text-gold-400 font-semibold border border-gold-500/30">APA 7 · Harvard · IEEE · MLA</span>
+              <span class="text-slate-200 font-medium">Direct Subject Specialists</span>
+            </div>
+          </div>
+
+          <!-- Instant Price Estimator Widget -->
+          <div class="bg-white text-navy-900 rounded-2xl p-6 shadow-2xl border border-[#e5dfd5]">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h2 class="font-serif-display text-xl font-bold text-navy-900">Instant Quote Calculator</h2>
+                <p class="text-xs text-slate-500">Transparent estimate before you order</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-700/10 text-emerald-700 text-xs font-bold">No Hidden Fees</span>
+            </div>
+
+            <form id="quick-estimator-form" class="space-y-3.5">
+              <div>
+                <label for="qe-service" class="block text-xs font-semibold text-slate-700 mb-1">Select Service</label>
+                <select id="qe-service" class="w-full rounded-xl border border-slate-300 bg-ivory px-3.5 py-2.5 text-sm font-medium focus:border-navy-800 focus:outline-none"></select>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3">
+                <div>
+                  <label for="qe-level" class="block text-xs font-semibold text-slate-700 mb-1">Academic Level</label>
+                  <select id="qe-level" class="w-full rounded-xl border border-slate-300 bg-ivory px-3 py-2.5 text-xs font-medium focus:border-navy-800 focus:outline-none"></select>
+                </div>
+                <div>
+                  <label for="qe-urgency" class="block text-xs font-semibold text-slate-700 mb-1">Deadline</label>
+                  <select id="qe-urgency" class="w-full rounded-xl border border-slate-300 bg-ivory px-3 py-2.5 text-xs font-medium focus:border-navy-800 focus:outline-none"></select>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between text-xs mb-1.5">
+                  <label id="qe-units-label" for="qe-units" class="font-semibold text-slate-700">Pages (275 words/page)</label>
+                  <span id="qe-units-value" class="font-mono-num font-bold text-navy-800">4 pages</span>
+                </div>
+                <input id="qe-units" type="range" min="1" max="40" value="4" class="wws-range w-full" />
+              </div>
+
+              <div class="pt-3 border-t border-slate-200 flex items-center justify-between gap-4">
+                <div>
+                  <span class="block text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Estimated Total</span>
+                  <span id="qe-price" class="font-mono-num text-2xl font-bold text-navy-900">$56</span>
+                </div>
+                <a id="qe-order-link" href="order.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-bold shadow-md transition">
+                  <span>Continue to Order</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL 9 SERVICES OVERVIEW -->
+  <section id="services-overview" class="py-20 bg-editorial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Complete Academic &amp; Career Suite</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+            Every Document You Need, Mastered by Specialists
+          </h2>
+          <p class="text-slate-600 mt-3">
+            Choose from our 9 specialized services below. Click any service to place a tailored order immediately.
+          </p>
+        </div>
+        <a href="services.html" class="inline-flex items-center gap-2 text-sm font-bold text-navy-800 hover:text-gold-600 transition shrink-0">
+          <span>Compare Full Deliverables</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+
+      <!-- 9-Card Grid -->
+      <div id="home-services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically from js/data.js with static fallback -->
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL CRAFT SHOWCASE (3 Editorial Pillars) -->
+  <section class="py-20 bg-white border-y border-[#e5dfd5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Three Pillars of Precision</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+          Research Rigor Meets Editorial Craftsmanship
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Pillar 1 -->
+        <div class="group rounded-2xl overflow-hidden border border-[#e5dfd5] bg-ivory flex flex-col">
+          <div class="img-frame h-56 overflow-hidden">
+            <img src="assets/images/service-academic.jpg" alt="Academic assignments, case studies, and reports" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">01 · Academic Writing</span>
+              <h3 class="font-serif-display text-xl font-bold text-navy-900 mt-1.5">Assignments, Case Studies &amp; Reports</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Structured around your module learning outcomes, peer-reviewed literature, and analytical frameworks like SWOT, PESTLE, and financial models.
+              </p>
+            </div>
+            <a href="services.html?cat=academic" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600">
+              View Academic Services &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="group rounded-2xl overflow-hidden border border-[#e5dfd5] bg-ivory flex flex-col">
+          <div class="img-frame h-56 overflow-hidden">
+            <img src="assets/images/service-career.jpg" alt="Presentations, CVs, and Statements of Purpose" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">02 · Career &amp; Admissions</span>
+              <h3 class="font-serif-display text-xl font-bold text-navy-900 mt-1.5">Presentations, CVs &amp; SOPs</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Win admissions committees, scholarship panels, and recruiters with persuasive personal narratives, ATS-optimized resumes, and executive slide decks.
+              </p>
+            </div>
+            <a href="services.html?cat=career" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600">
+              View Career &amp; Deck Services &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="group rounded-2xl overflow-hidden border border-[#e5dfd5] bg-ivory flex flex-col">
+          <div class="img-frame h-56 overflow-hidden">
+            <img src="assets/images/service-editing.jpg" alt="Proofreading, academic editing, and formatting" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">03 · Editorial Polish</span>
+              <h3 class="font-serif-display text-xl font-bold text-navy-900 mt-1.5">Proofreading, Editing &amp; Formatting</h3>
+              <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                Turn good drafts into publication-ready manuscripts. We fix grammar, academic flow, automated tables of contents, and exact APA 7 / Harvard / IEEE citations.
+              </p>
+            </div>
+            <a href="services.html?cat=editorial" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-navy-800 hover:text-gold-600">
+              View Editorial Services &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS (4-STEP CONVERSION FLOW) -->
+  <section class="py-20 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Seamless Ordering Process</span>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+          From Brief to Submission in 4 Simple Steps
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-[#e5dfd5] relative">
+          <div class="h-11 w-11 rounded-xl bg-navy-800 text-gold-400 font-mono-num font-bold flex items-center justify-center mb-4">01</div>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900">Share Your Brief</h3>
+          <p class="text-sm text-slate-600 mt-2">Select your service, page/slide count, deadline, and attach your rubric or guidelines on our Order page.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-[#e5dfd5] relative">
+          <div class="h-11 w-11 rounded-xl bg-navy-800 text-gold-400 font-mono-num font-bold flex items-center justify-center mb-4">02</div>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900">Specialist Match</h3>
+          <p class="text-sm text-slate-600 mt-2">We assign a subject-qualified writer or senior editor in your exact field and confirm your milestone schedule.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-[#e5dfd5] relative">
+          <div class="h-11 w-11 rounded-xl bg-navy-800 text-gold-400 font-mono-num font-bold flex items-center justify-center mb-4">03</div>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900">Draft &amp; Quality Audit</h3>
+          <p class="text-sm text-slate-600 mt-2">Every file passes citation verification, editorial polishing, and originality checks before delivery.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-[#e5dfd5] relative">
+          <div class="h-11 w-11 rounded-xl bg-emerald-700 text-white font-mono-num font-bold flex items-center justify-center mb-4">04</div>
+          <h3 class="font-serif-display text-lg font-bold text-navy-900">Deliver &amp; Refine</h3>
+          <p class="text-sm text-slate-600 mt-2">Receive your clean document ahead of your deadline with 14 days of complimentary revisions included.</p>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="order.html" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white font-bold shadow-md transition">
+          <span>Place Your Order Now</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE WRITE WISE STUDIO -->
+  <section class="py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-5">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">The Write Wise Guarantee</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold leading-tight">
+            Zero Shortcuts. Built for Real Academic Standards.
+          </h2>
+          <p class="text-slate-300 leading-relaxed">
+            Students, researchers, and professionals choose Write Wise Studio because we combine deep subject literacy with obsessive editorial precision.
+          </p>
+          <div class="pt-2">
+            <a href="about.html" class="inline-flex items-center gap-2 text-gold-400 hover:text-gold-300 font-bold text-sm">
+              <span>Read About Our 5-Stage Quality Process</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <div class="text-gold-400 font-bold text-sm mb-2">01 · Plagiarism-Free Guarantee</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Written fresh from scratch using credible journals, textbooks, and verified data — never recycled or spun.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <div class="text-gold-400 font-bold text-sm mb-2">02 · Strict Confidentiality</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Your files, identity, and university details remain strictly private under our non-disclosure commitment.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <div class="text-gold-400 font-bold text-sm mb-2">03 · Citation Precision</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Flawless APA 7th, Harvard, MLA, Chicago, OSCOLA, and IEEE formatting — both in-text and bibliography.</p>
+          </div>
+          <div class="rounded-2xl bg-white/5 border border-white/10 p-6">
+            <div class="text-gold-400 font-bold text-sm mb-2">04 · Direct WhatsApp &amp; Email Updates</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Fast human responses in under 15 minutes, progress check-ins for long reports, and free post-delivery edits.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-20 bg-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Client Outcomes</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-navy-900 mt-2">
+            Results That Speak for Themselves
+          </h2>
+        </div>
+        <p class="text-sm text-slate-600">Rated 4.9/5 across undergraduate, Master's, and career clients.</p>
+      </div>
+
+      <div id="testimonials-grid" class="grid md:grid-cols-2 gap-6">
+        <!-- Populated from js/data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ PREVIEW -->
+  <section class="py-20 bg-white border-t border-[#e5dfd5]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Common Questions</span>
+        <h2 class="font-serif-display text-3xl font-bold text-navy-900 mt-2">Everything You Need to Know</h2>
+      </div>
+      <div id="home-faq-list" class="space-y-3">
+        <!-- Populated from js/data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGH-CONVERTING FINAL CTA -->
+  <section class="py-16 bg-cream border-t border-[#e5dfd5]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-oxford-hero text-white p-8 sm:p-12 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div class="max-w-xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Ready to Get Started?</span>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold mt-2">
+            Have an Upcoming Deadline or Application?
+          </h2>
+          <p class="text-slate-300 mt-3">
+            Lock in your writer or editor today. Get an instant price estimate and submit your brief in under 2 minutes.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full lg:w-auto">
+          <a href="order.html" class="px-7 py-4 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-center shadow-lg transition">
+            Place Order Now &rarr;
+          </a>
+          <a href="contact.html" class="px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-center transition">
+            Ask a Question
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div>
+          <a href="index.html" class="flex items-center gap-2.5 mb-4">
+            <div class="h-9 w-9 rounded-lg bg-navy-800 text-gold-400 flex items-center justify-center border border-gold-500/30">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+              </svg>
+            </div>
+            <span class="font-serif-display text-lg font-bold text-white">Write Wise Studio</span>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Dedicated academic writing, career documents, and editorial polishing studio built for clarity, originality, and deadline certainty.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Writing &amp; Career Services</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="order.html?service=assignments" class="hover:text-gold-400 transition">Assignments</a></li>
+            <li><a href="order.html?service=case-studies" class="hover:text-gold-400 transition">Case Studies</a></li>
+            <li><a href="order.html?service=reports" class="hover:text-gold-400 transition">Reports</a></li>
+            <li><a href="order.html?service=presentations" class="hover:text-gold-400 transition">Presentations</a></li>
+            <li><a href="order.html?service=cvs" class="hover:text-gold-400 transition">CVs &amp; Resumes</a></li>
+            <li><a href="order.html?service=sops" class="hover:text-gold-400 transition">SOPs (Statements of Purpose)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Editorial &amp; Studio</h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="order.html?service=proofreading" class="hover:text-gold-400 transition">Proofreading</a></li>
+            <li><a href="order.html?service=editing" class="hover:text-gold-400 transition">Academic Editing</a></li>
+            <li><a href="order.html?service=formatting" class="hover:text-gold-400 transition">Formatting &amp; Referencing</a></li>
+            <li><a href="pricing.html" class="hover:text-gold-400 transition">Pricing &amp; Calculator</a></li>
+            <li><a href="about.html" class="hover:text-gold-400 transition">Quality Assurance &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Direct Order Desk</h3>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li>Email: <a href="mailto:orders@writewisestudio.com" class="text-white hover:text-gold-400">orders@writewisestudio.com</a></li>
+            <li>WhatsApp Desk: <span class="text-white font-mono-num">+94 77 000 0000</span></li>
+            <li>Hours: Daily 8:00 AM – 11:30 PM (24/7 Urgent)</li>
+          </ul>
+          <a href="order.html" class="mt-5 inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-gold-500 hover:bg-gold-400 text-navy-950 text-xs font-bold transition">
+            Start New Order &rarr;
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; <span data-current-year>2026</span> Write Wise Studio. All rights reserved.</p>
+        <p>Originality-first academic consulting, editing, and career document studio.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Render 9 Services Grid
+      const grid = document.getElementById("home-services-grid");
+      if (grid && window.WWS_SERVICES) {
+        const renderGrid = () => {
+          grid.innerHTML = window.WWS_SERVICES.map((svc, idx) => {
+            const unitSuffix = svc.unitType === "slide" ? "/slide" : svc.unitType === "package" ? "/pkg" : "/page";
+            return `
+              <article class="editorial-card bg-white rounded-2xl p-6 border border-[#e5dfd5] flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-4">
+                    <span class="px-2.5 py-1 rounded-md bg-cream text-navy-800 text-[11px] font-bold uppercase tracking-wider">${svc.categoryLabel}</span>
+                    <span class="text-xs font-semibold text-emerald-700">${svc.badge}</span>
+                  </div>
+                  <h3 class="font-serif-display text-xl font-bold text-navy-900">${idx + 1}. ${svc.name}</h3>
+                  <p class="text-sm text-slate-600 mt-2 leading-relaxed">${svc.summary}</p>
+                  <ul class="mt-4 space-y-1.5">
+                    ${svc.deliverables.slice(0, 2).map((d) => `
+                      <li class="flex items-start gap-2 text-xs text-slate-600">
+                        <svg class="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>${d}</span>
+                      </li>
+                    `).join("")}
+                  </ul>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                  <div>
+                    <span class="block text-[11px] text-slate-400 font-semibold uppercase">From</span>
+                    <span class="font-mono-num text-base font-bold text-navy-900">${window.formatPrice(svc.basePriceUsd)}<span class="text-xs font-normal text-slate-500">${unitSuffix}</span></span>
+                  </div>
+                  <a href="order.html?service=${svc.id}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-800 hover:bg-gold-500 hover:text-navy-950 text-white text-xs font-bold transition">
+                    <span>Order Now</span>
+                    <span>&rarr;</span>
+                  </a>
+                </div>
+              </article>
+            `;
+          }).join("");
+        };
+        renderGrid();
+        document.addEventListener("wws:currencyChanged", renderGrid);
+      }
+
+      // Render Testimonials
+      const tGrid = document.getElementById("testimonials-grid");
+      if (tGrid && window.WWS_TESTIMONIALS) {
+        tGrid.innerHTML = window.WWS_TESTIMONIALS.map((t) => `
+          <div class="bg-white rounded-2xl p-7 border border-[#e5dfd5] flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <div class="flex gap-1 text-gold-500">
+                  ${Array(t.rating).fill('<svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>').join("")}
+                </div>
+                <span class="px-2.5 py-1 rounded-md bg-cream text-xs font-semibold text-navy-800">${t.service}</span>
+              </div>
+              <p class="text-slate-700 leading-relaxed text-[15px]">"${t.quote}"</p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <div class="font-bold text-navy-900 text-sm">${t.name}</div>
+              <div class="text-xs text-slate-500">${t.program}</div>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      // Render FAQ Preview (first 4)
+      const faqList = document.getElementById("home-faq-list");
+      if (faqList && window.WWS_FAQS) {
+        faqList.innerHTML = window.WWS_FAQS.slice(0, 4).map((f, i) => `
+          <div class="faq-item ${i === 0 ? "open" : ""} rounded-2xl border border-[#e5dfd5] bg-ivory overflow-hidden">
+            <button type="button" class="faq-trigger w-full px-6 py-4 text-left flex items-center justify-between gap-4 font-semibold text-navy-900 hover:bg-cream/60 transition">
+              <span>${f.q}</span>
+              <svg class="faq-chevron w-5 h-5 text-slate-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner px-6 pb-4 text-sm text-slate-600 leading-relaxed">${f.a}</div>
+            </div>
+          </div>
+        `).join("");
+      }
+    });
+  </script>
+</body>
+</html>

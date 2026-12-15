@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place Your Order — Write Wise Studio</title>
+  <meta name="description" content="Submit your assignment, case study, report, presentation, CV, SOP, proofreading, editing, or formatting brief and get an instant price quote." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#0a1220', 900: '#0f172a', 800: '#132238', 700: '#1e3352' },
+            ivory: '#faf8f5',
+            cream: '#f3efe8',
+            gold: { 400: '#e0ad48', 500: '#c8922d', 600: '#b17d1f' },
+            emerald: { 700: '#1b5e4b', 800: '#14493a' }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-ivory text-navy-900 antialiased">
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-40 border-b border-[#e5dfd5] bg-ivory/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center border border-gold-500/30">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif-display text-xl font-bold text-navy-900 block leading-none">Write Wise Studio</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate-500 font-semibold">Order Desk</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="index.html" class="hover:text-navy-900 transition">Home</a>
+        <a href="services.html" class="hover:text-navy-900 transition">Services</a>
+        <a href="pricing.html" class="hover:text-navy-900 transition">Pricing</a>
+        <a href="about.html" class="hover:text-navy-900 transition">About &amp; QA</a>
+        <a href="contact.html" class="hover:text-navy-900 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="inline-flex items-center rounded-lg bg-cream p-1 border border-[#e5dfd5] text-xs font-semibold">
+          <button type="button" data-currency-btn="USD" class="px-2.5 py-1 rounded-md transition">USD $</button>
+          <button type="button" data-currency-btn="LKR" class="px-2.5 py-1 rounded-md transition">LKR Rs</button>
+        </div>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-[#e5dfd5] text-navy-900">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#e5dfd5] bg-ivory px-4 py-4 space-y-3">
+      <a href="index.html" class="block py-2 text-slate-700">Home</a>
+      <a href="services.html" class="block py-2 text-slate-700">Services</a>
+      <a href="pricing.html" class="block py-2 text-slate-700">Pricing</a>
+      <a href="about.html" class="block py-2 text-slate-700">About &amp; QA</a>
+      <a href="contact.html" class="block py-2 text-slate-700">Contact</a>
+    </div>
+  </header>
+
+  <!-- Order Banner -->
+  <section class="bg-oxford-hero text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">2-Minute Order Intake</span>
+        <h1 class="font-serif-display text-3xl sm:text-4xl font-bold mt-1">Place Your Custom Order</h1>
+        <p class="text-slate-300 text-sm sm:text-base mt-1.5">Configure your project below and dispatch your brief via WhatsApp, Email, or Instant Receipt.</p>
+      </div>
+      <div class="flex items-center gap-3 text-xs bg-white/10 border border-white/15 px-4 py-3 rounded-xl">
+        <span class="h-2.5 w-2.5 rounded-full bg-emerald-400 live-dot"></span>
+        <span>Average Desk Response: <strong class="text-white">&lt; 15 mins</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form & Sticky Summary -->
+  <section class="py-12 bg-editorial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <form id="full-order-form" class="grid lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Left Form Sections -->
+        <div class="lg:col-span-8 space-y-6">
+
+          <!-- Step 1: Project Scope -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#e5dfd5] shadow-sm space-y-5">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+              <span class="h-8 w-8 rounded-lg bg-navy-800 text-gold-400 font-mono-num text-sm font-bold flex items-center justify-center">01</span>
+              <div>
+                <h2 class="font-serif-display text-xl font-bold text-navy-900">Service &amp; Scope</h2>
+                <p class="text-xs text-slate-500">Choose what you need and your target deadline</p>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="sm:col-span-2">
+                <label for="ord-service" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Service Type *</label>
+                <select id="ord-service" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-semibold focus:border-navy-800 focus:outline-none"></select>
+              </div>
+
+              <div>
+                <label for="ord-level" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Academic / Career Level *</label>
+                <select id="ord-level" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none"></select>
+              </div>
+
+              <div>
+                <label for="ord-urgency" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Turnaround Deadline *</label>
+                <select id="ord-urgency" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none"></select>
+              </div>
+            </div>
+
+            <!-- Volume Slider + Numeric Input -->
+            <div class="bg-ivory rounded-2xl p-4 border border-[#e5dfd5]">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <label id="ord-units-label" for="ord-units" class="text-sm font-bold text-navy-900">Pages (275 words/page)</label>
+                <span id="ord-units-meta" class="text-xs font-semibold text-emerald-700">Approx. 1,100 words</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <input id="ord-units-range" type="range" min="1" max="40" value="4" class="wws-range flex-1" />
+                <input id="ord-units" type="number" min="1" max="120" value="4" class="w-20 rounded-xl border border-slate-300 bg-white px-3 py-2 text-center font-mono-num font-bold text-navy-900 focus:border-navy-800 focus:outline-none" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Brief & Academic Requirements -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#e5dfd5] shadow-sm space-y-5">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+              <span class="h-8 w-8 rounded-lg bg-navy-800 text-gold-400 font-mono-num text-sm font-bold flex items-center justify-center">02</span>
+              <div>
+                <h2 class="font-serif-display text-xl font-bold text-navy-900">Brief &amp; Instructions</h2>
+                <p class="text-xs text-slate-500">Provide topic details, formatting style, and rubric notes</p>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="ord-subject" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Subject / Field</label>
+                <input id="ord-subject" type="text" placeholder="e.g. Strategic Management, Nursing, IT, Law" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+              </div>
+              <div>
+                <label for="ord-citation" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Citation / Style Format</label>
+                <select id="ord-citation" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm font-medium focus:border-navy-800 focus:outline-none">
+                  <option value="APA 7th Edition">APA 7th Edition</option>
+                  <option value="Harvard">Harvard Referencing</option>
+                  <option value="IEEE">IEEE</option>
+                  <option value="MLA 9th Edition">MLA 9th Edition</option>
+                  <option value="Chicago / Turabian">Chicago / Turabian</option>
+                  <option value="OSCOLA">OSCOLA (Law)</option>
+                  <option value="Not Applicable (CV / SOP / Deck)">Not Applicable (CV / SOP / Deck)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="ord-topic" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Project Topic / Title / Target Role or University</label>
+              <input id="ord-topic" type="text" placeholder="e.g. Supply Chain Resilience Case Study or MSc Data Science SOP for TU Munich" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+            </div>
+
+            <div>
+              <label for="ord-instructions" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Detailed Instructions &amp; Rubric Requirements</label>
+              <textarea id="ord-instructions" rows="4" placeholder="Paste your assignment prompt, word count breakdown, required frameworks, or career background highlights..." class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none"></textarea>
+            </div>
+
+            <div>
+              <label for="ord-drive-link" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Google Drive / OneDrive Link to Rubric or Draft (Optional)</label>
+              <input id="ord-drive-link" type="url" placeholder="https://drive.google.com/... (or attach directly via WhatsApp / Email)" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+            </div>
+
+            <!-- Optional Add-ons -->
+            <div class="pt-2">
+              <span class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2.5">Optional Quality Upgrades</span>
+              <div class="grid sm:grid-cols-3 gap-3">
+                <label class="flex items-start gap-2.5 p-3 rounded-xl border border-[#e5dfd5] bg-ivory cursor-pointer hover:border-gold-500 transition">
+                  <input type="checkbox" name="addons" value="plagiarism-report" class="mt-1 accent-navy-800" />
+                  <span class="text-xs">
+                    <strong class="block text-navy-900">Similarity Report</strong>
+                    <span class="text-slate-500 font-mono-num" data-usd-price="5" data-price-prefix="+ ">+ $5</span>
+                  </span>
+                </label>
+                <label class="flex items-start gap-2.5 p-3 rounded-xl border border-[#e5dfd5] bg-ivory cursor-pointer hover:border-gold-500 transition">
+                  <input type="checkbox" name="addons" value="cover-letter" class="mt-1 accent-navy-800" />
+                  <span class="text-xs">
+                    <strong class="block text-navy-900">Cover Letter / Brief</strong>
+                    <span class="text-slate-500 font-mono-num" data-usd-price="12" data-price-prefix="+ ">+ $12</span>
+                  </span>
+                </label>
+                <label class="flex items-start gap-2.5 p-3 rounded-xl border border-[#e5dfd5] bg-ivory cursor-pointer hover:border-gold-500 transition">
+                  <input type="checkbox" name="addons" value="priority-review" class="mt-1 accent-navy-800" />
+                  <span class="text-xs">
+                    <strong class="block text-navy-900">Senior Editor Audit</strong>
+                    <span class="text-slate-500 font-mono-num" data-usd-price="10" data-price-prefix="+ ">+ $10</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: Contact Details -->
+          <div class="bg-white rounded-3xl p-6 sm:p-8 border border-[#e5dfd5] shadow-sm space-y-5">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-100">
+              <span class="h-8 w-8 rounded-lg bg-navy-800 text-gold-400 font-mono-num text-sm font-bold flex items-center justify-center">03</span>
+              <div>
+                <h2 class="font-serif-display text-xl font-bold text-navy-900">Your Contact Details</h2>
+                <p class="text-xs text-slate-500">100% confidential — used only to deliver your document &amp; updates</p>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="ord-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+                <input id="ord-name" type="text" required placeholder="Your name" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+              </div>
+              <div>
+                <label for="ord-email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email Address *</label>
+                <input id="ord-email" type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+              </div>
+              <div>
+                <label for="ord-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">WhatsApp / Phone *</label>
+                <input id="ord-phone" type="tel" required placeholder="+94 77 123 4567" class="w-full rounded-xl border border-slate-300 bg-ivory px-4 py-3 text-sm focus:border-navy-800 focus:outline-none" />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sticky Summary Card -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-5">
+          <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-7 shadow-2xl border border-white/10">
+            <div class="flex items-center justify-between pb-4 border-b border-white/10">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider text-gold-400 font-bold">Live Order Summary</span>
+                <h3 class="font-serif-display text-xl font-bold mt-0.5">Order Receipt</h3>
+              </div>
+              <span id="sum-ref" class="font-mono-num text-xs px-2.5 py-1 rounded-md bg-white/10 text-slate-200">WWS-2026-1024</span>
+            </div>
+
+            <dl class="mt-5 space-y-3 text-sm">
+              <div class="flex justify-between gap-3">
+                <dt class="text-slate-400">Service</dt>
+                <dd id="sum-service" class="font-semibold text-right">Assignments</dd>
+              </div>
+              <div class="flex justify-between gap-3">
+                <dt class="text-slate-400">Level</dt>
+                <dd id="sum-level" class="font-medium text-right text-slate-200">Undergraduate</dd>
+              </div>
+              <div class="flex justify-between gap-3">
+                <dt class="text-slate-400">Volume</dt>
+                <dd id="sum-volume" class="font-mono-num text-right text-slate-200">4 Pages</dd>
+              </div>
+              <div class="flex justify-between gap-3">
+                <dt class="text-slate-400">Deadline</dt>
+                <dd id="sum-deadline" class="text-right text-emerald-300 font-medium">3–5 Days</dd>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex justify-between gap-3">
+                <dt class="text-slate-400">Base Quote</dt>
+                <dd id="sum-base" class="font-mono-num">$56</dd>
+              </div>
+              <div class="flex justify-between gap-3">
+                <dt class="text-slate-400">Upgrades</dt>
+                <dd id="sum-addons" class="font-mono-num text-slate-300">None</dd>
+              </div>
+            </dl>
+
+            <div class="mt-5 pt-4 border-t border-white/15 flex items-baseline justify-between">
+              <span class="text-xs uppercase tracking-wider text-slate-400 font-bold">Estimated Total</span>
+              <span id="sum-total" class="font-mono-num text-3xl font-bold text-gold-400">$56</span>
+            </div>
+
+            <!-- Primary Conversion Actions -->
+            <div class="mt-6 space-y-2.5">
+              <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm shadow-lg transition">
+                Generate Order Confirmation &rarr;
+              </button>
+
+              <button id="btn-order-whatsapp" type="button" class="w-full py-3 px-5 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                <span>Send Brief via WhatsApp</span>
+              </button>
+
+              <div class="grid grid-cols-2 gap-2.5">
+                <button id="btn-order-email" type="button" class="py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition">
+                  Send via Email
+                </button>
+                <button id="btn-order-copy" type="button" class="py-2.5 px-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition">
+                  Copy Brief
+                </button>
+              </div>
+            </div>
+
+            <p class="mt-4 text-[11px] text-slate-400 text-center leading-relaxed">
+              No upfront card charge on this form. Our Order Desk confirms specialist availability before payment.
+            </p>
+          </div>
+        </aside>
+      </form>
+    </div>
+  </section>
+
+  <!-- Order Confirmation Modal -->
+  <div id="order-confirmation-modal" class="hidden fixed inset-0 z-50 bg-navy-950/75 backdrop-blur-sm items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-[#e5dfd5] space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="px-2.5 py-1 rounded-full bg-emerald-700/10 text-emerald-700 text-xs font-bold">Order Brief Ready</span>
+          <h3 class="font-serif-display text-2xl font-bold text-navy-900 mt-2">Reference: <span id="modal-ref-id" class="font-mono-num text-gold-600"></span></h3>
+          <p class="text-sm text-slate-600 mt-1">Dispatch this confirmed brief to our Order Desk on WhatsApp or Email so your specialist can begin immediately.</p>
+        </div>
+        <button id="modal-close-btn" type="button" class="p-2 rounded-lg text-slate-400 hover:text-navy-900 hover:bg-cream">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <pre id="modal-order-summary" class="bg-ivory border border-[#e5dfd5] rounded-2xl p-4 text-xs font-mono-num text-slate-700 whitespace-pre-wrap max-h-60 overflow-y-auto"></pre>
+
+      <div class="grid sm:grid-cols-2 gap-3">
+        <a id="modal-whatsapp-link" href="#" target="_blank" rel="noopener" class="py-3 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm text-center transition">
+          Open in WhatsApp &rarr;
+        </a>
+        <a id="modal-email-link" href="#" class="py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-900 text-white font-bold text-sm text-center transition">
+          Open in Email App &rarr;
+        </a>
+      </div>
+
+      <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
+        <button id="modal-copy-btn" type="button" class="font-bold text-navy-800 hover:text-gold-600">Copy Order Brief</button>
+        <button type="button" onclick="window.print()" class="font-semibold text-slate-500 hover:text-navy-900">Print / Save PDF Receipt</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>&copy; <span data-current-year>2026</span> Write Wise Studio. All rights reserved.</p>
+      <div class="flex flex-wrap gap-5 text-slate-400">
+        <a href="index.html" class="hover:text-gold-400">Home</a>
+        <a href="services.html" class="hover:text-gold-400">Services</a>
+        <a href="pricing.html" class="hover:text-gold-400">Pricing</a>
+        <a href="about.html" class="hover:text-gold-400">About</a>
+        <a href="contact.html" class="hover:text-gold-400">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our 9 Services — Write Wise Studio</title>
+  <meta name="description" content="Explore all 9 Write Wise Studio services: Assignments, Case Studies, Reports, Presentations, CVs, SOPs, Proofreading, Editing, and Formatting." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: '#0a1220', 900: '#0f172a', 800: '#132238', 700: '#1e3352' },
+            ivory: '#faf8f5',
+            cream: '#f3efe8',
+            gold: { 400: '#e0ad48', 500: '#c8922d', 600: '#b17d1f' },
+            emerald: { 700: '#1b5e4b', 800: '#14493a' }
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-ivory text-navy-900 antialiased">
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-40 border-b border-[#e5dfd5] bg-ivory/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-navy-800 text-gold-400 flex items-center justify-center border border-gold-500/30">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-serif-display text-xl font-bold text-navy-900 block leading-none">Write Wise Studio</span>
+          <span class="text-[11px] uppercase tracking-[0.16em] text-slate-500 font-semibold">Academic &amp; Career Craft</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-700">
+        <a href="index.html" class="hover:text-navy-900 transition">Home</a>
+        <a href="services.html" class="text-navy-900 font-semibold border-b-2 border-gold-500 pb-0.5">Services</a>
+        <a href="pricing.html" class="hover:text-navy-900 transition">Pricing</a>
+        <a href="about.html" class="hover:text-navy-900 transition">About &amp; QA</a>
+        <a href="contact.html" class="hover:text-navy-900 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="hidden sm:inline-flex items-center rounded-lg bg-cream p-1 border border-[#e5dfd5] text-xs font-semibold">
+          <button type="button" data-currency-btn="USD" class="px-2.5 py-1 rounded-md transition">USD $</button>
+          <button type="button" data-currency-btn="LKR" class="px-2.5 py-1 rounded-md transition">LKR Rs</button>
+        </div>
+        <a href="order.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-semibold transition">
+          <span>Place an Order</span>
+          <span class="text-gold-400">&rarr;</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg border border-[#e5dfd5] text-navy-900">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#e5dfd5] bg-ivory px-4 py-4 space-y-3">
+      <a href="index.html" class="block py-2 text-slate-700">Home</a>
+      <a href="services.html" class="block py-2 font-semibold text-navy-900">Services</a>
+      <a href="pricing.html" class="block py-2 text-slate-700">Pricing</a>
+      <a href="about.html" class="block py-2 text-slate-700">About &amp; QA</a>
+      <a href="contact.html" class="block py-2 text-slate-700">Contact</a>
+      <a href="order.html" class="block w-full text-center py-3 rounded-xl bg-gold-500 text-navy-950 font-bold">Start Your Order &rarr;</a>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="bg-oxford-hero text-white py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Complete 9-Service Catalog</span>
+        <h1 class="font-serif-display text-4xl sm:text-5xl font-bold mt-2 leading-tight">
+          Tailored Writing, Career Strategy &amp; Editorial Services
+        </h1>
+        <p class="text-slate-300 mt-4 text-lg leading-relaxed">
+          Every project is matched with a domain specialist and delivered ready for submission. Filter by category or jump straight into your order brief.
+        </p>
+
+        <!-- Category Filter Tabs -->
+        <div class="mt-8 flex flex-wrap gap-2.5" id="service-filter-tabs">
+          <button type="button" data-filter="all" class="filter-tab px-4 py-2 rounded-xl text-sm font-bold bg-gold-500 text-navy-950 transition">All 9 Services</button>
+          <button type="button" data-filter="academic" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Academic Writing (3)</button>
+          <button type="button" data-filter="career" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Presentations, CVs &amp; SOPs (3)</button>
+          <button type="button" data-filter="editorial" class="filter-tab px-4 py-2 rounded-xl text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition">Proofreading, Editing &amp; Formatting (3)</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Service Cards -->
+  <section class="py-16 bg-editorial-grid">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="detailed-services-list" class="space-y-8">
+        <!-- Rendered dynamically from js/data.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Supported Citation & Disciplines Strip -->
+  <section class="py-16 bg-white border-t border-[#e5dfd5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-600">Universal Standards</span>
+        <h2 class="font-serif-display text-3xl font-bold text-navy-900 mt-2">
+          All Major Referencing Styles &amp; Academic Disciplines
+        </h2>
+        <p class="text-slate-600 mt-3 leading-relaxed">
+          Whether you are submitting a UK university business report in Harvard style, a nursing assignment in APA 7th, or an engineering project in IEEE, our team formats every citation accurately.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-2">
+          <span class="px-3 py-1.5 rounded-lg bg-cream border border-[#e5dfd5] text-xs font-bold text-navy-900">APA 7th Edition</span>
+          <span class="px-3 py-1.5 rounded-lg bg-cream border border-[#e5dfd5] text-xs font-bold text-navy-900">Harvard</span>
+          <span class="px-3 py-1.5 rounded-lg bg-cream border border-[#e5dfd5] text-xs font-bold text-navy-900">IEEE</span>
+          <span class="px-3 py-1.5 rounded-lg bg-cream border border-[#e5dfd5] text-xs font-bold text-navy-900">MLA 9th</span>
+          <span class="px-3 py-1.5 rounded-lg bg-cream border border-[#e5dfd5] text-xs font-bold text-navy-900">Chicago / Turabian</span>
+          <span class="px-3 py-1.5 rounded-lg bg-cream border border-[#e5dfd5] text-xs font-bold text-navy-900">OSCOLA Law</span>
+        </div>
+      </div>
+      <div class="bg-navy-900 text-white rounded-2xl p-8">
+        <h3 class="font-serif-display text-2xl font-bold">Need a Custom Bundle?</h3>
+        <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+          Combining a final report with a presentation deck, or applying abroad with a CV + Statement of Purpose package? Ask for bundled pricing when placing your order.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="order.html" class="px-6 py-3 rounded-xl bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm transition">Place Custom Order &rarr;</a>
+          <a href="pricing.html" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition">View Rate Card</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-300 py-10 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>&copy; <span data-current-year>2026</span> Write Wise Studio. All rights reserved.</p>
+      <div class="flex flex-wrap gap-5 text-slate-400">
+        <a href="index.html" class="hover:text-gold-400">Home</a>
+        <a href="services.html" class="hover:text-gold-400">Services</a>
+        <a href="pricing.html" class="hover:text-gold-400">Pricing</a>
+        <a href="order.html" class="hover:text-gold-400">Place Order</a>
+        <a href="about.html" class="hover:text-gold-400">About</a>
+        <a href="contact.html" class="hover:text-gold-400">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const container = document.getElementById("detailed-services-list");
+      const tabs = document.querySelectorAll("#service-filter-tabs .filter-tab");
+      const urlCat = new URLSearchParams(window.location.search).get("cat") || "all";
+      let activeFilter = ["all", "academic", "career", "editorial"].includes(urlCat) ? urlCat : "all";
+
+      function updateTabUI() {
+        tabs.forEach((t) => {
+          const isMatch = t.getAttribute("data-filter") === activeFilter;
+          t.classList.toggle("bg-gold-500", isMatch);
+          t.classList.toggle("text-navy-950", isMatch);
+          t.classList.toggle("font-bold", isMatch);
+          t.classList.toggle("bg-white/10", !isMatch);
+          t.classList.toggle("text-white", !isMatch);
+        });
+      }
+
+      function renderServices() {
+        const list = window.WWS_SERVICES.filter(
+          (s) => activeFilter === "all" || s.category === activeFilter
+        );
+
+        container.innerHTML = list.map((svc) => {
+          const unitSuffix = svc.unitType === "slide" ? "/slide" : svc.unitType === "package" ? "/package" : "/page (275 words)";
+          return `
+            <article id="${svc.id}" class="bg-white rounded-3xl border border-[#e5dfd5] overflow-hidden shadow-sm hover:shadow-xl transition grid lg:grid-cols-12">
+              <div class="lg:col-span-4 img-frame relative min-h-[220px]">
+                <img src="${svc.image}" alt="${svc.name}" class="w-full h-full object-cover" />
+                <div class="absolute top-4 left-4">
+                  <span class="px-3 py-1 rounded-full bg-navy-900/85 backdrop-blur text-gold-400 text-xs font-bold">${svc.categoryLabel}</span>
+                </div>
+              </div>
+              <div class="lg:col-span-8 p-7 sm:p-8 flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-navy-900">${svc.name}</h2>
+                    <span class="px-3 py-1 rounded-lg bg-emerald-700/10 text-emerald-700 text-xs font-bold">${svc.turnaround}</span>
+                  </div>
+                  <p class="text-slate-600 mt-3 leading-relaxed">${svc.summary}</p>
+
+                  <div class="mt-5 grid sm:grid-cols-2 gap-2.5">
+                    ${svc.deliverables.map((item) => `
+                      <div class="flex items-start gap-2 text-sm text-slate-700">
+                        <svg class="w-4 h-4 text-emerald-700 shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+                        <span>${item}</span>
+                      </div>
+                    `).join("")}
+                  </div>
+                </div>
+
+                <div class="mt-7 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                  <div>
+                    <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold block">Starting Rate</span>
+                    <span class="font-mono-num text-2xl font-bold text-navy-900">${window.formatPrice(svc.basePriceUsd)}</span>
+                    <span class="text-xs text-slate-500">${unitSuffix}</span>
+                  </div>
+                  <div class="flex flex-wrap gap-3">
+                    <a href="pricing.html?service=${svc.id}" class="px-4 py-2.5 rounded-xl border border-[#e5dfd5] hover:bg-cream text-navy-900 text-sm font-semibold transition">Estimate Cost</a>
+                    <a href="order.html?service=${svc.id}" class="px-6 py-2.5 rounded-xl bg-navy-800 hover:bg-gold-500 hover:text-navy-950 text-white text-sm font-bold shadow-sm transition">
+                      Order ${svc.shortName} &rarr;
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          activeFilter = tab.getAttribute("data-filter");
+          updateTabUI();
+          renderServices();
+        });
+      });
+
+      updateTabUI();
+      renderServices();
+      document.addEventListener("wws:currencyChanged", renderServices);
+    });
+  </script>
+</body>
+</html>
