@@ -211,16 +211,16 @@
 
               <div>
                 <div class="flex items-center justify-between text-xs mb-1.5">
-                  <label id="qe-units-label" for="qe-units" class="font-semibold text-slate-700">Pages (275 words/page)</label>
-                  <span id="qe-units-value" class="font-mono-num font-bold text-navy-800">4 pages</span>
+                  <label id="qe-units-label" for="qe-units" class="font-semibold text-slate-700">Word Count (per 1,000 words)</label>
+                  <span id="qe-units-value" class="font-mono-num font-bold text-navy-800">1,500 words</span>
                 </div>
-                <input id="qe-units" type="range" min="1" max="40" value="4" class="wws-range w-full" />
+                <input id="qe-units" type="range" min="500" max="15000" step="500" value="1500" class="wws-range w-full" />
               </div>
 
               <div class="pt-3 border-t border-slate-200 flex items-center justify-between gap-4">
                 <div>
                   <span class="block text-[11px] uppercase tracking-wider text-slate-500 font-semibold">Estimated Total</span>
-                  <span id="qe-price" class="font-mono-num text-2xl font-bold text-navy-900">$56</span>
+                  <span id="qe-price" class="font-mono-num text-2xl font-bold text-navy-900">Rs. 3,450</span>
                 </div>
                 <a id="qe-order-link" href="order.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-navy-800 hover:bg-navy-900 text-white text-sm font-bold shadow-md transition">
                   <span>Continue to Order</span>
@@ -516,7 +516,7 @@
         <div>
           <h3 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Direct Order Desk</h3>
           <ul class="space-y-2.5 text-sm text-slate-400">
-            <li>Email: <a href="mailto:orders@writewisestudio.com" class="text-white hover:text-gold-400">orders@writewisestudio.com</a></li>
+            <li>Email: <a href="mailto:writewisestudio92@gmail.com" class="text-white hover:text-gold-400">writewisestudio92@gmail.com</a></li>
             <li>WhatsApp Desk: <span class="text-white font-mono-num">+94 77 000 0000</span></li>
             <li>Hours: Daily 8:00 AM – 11:30 PM (24/7 Urgent)</li>
           </ul>
@@ -543,7 +543,7 @@
       if (grid && window.WWS_SERVICES) {
         const renderGrid = () => {
           grid.innerHTML = window.WWS_SERVICES.map((svc, idx) => {
-            const unitSuffix = svc.unitType === "slide" ? "/slide" : svc.unitType === "package" ? "/pkg" : "/page";
+            const unitSuffix = svc.unitType === "slide" ? "/slide" : svc.unitType === "package" ? "/pkg" : "/1,000 words";
             return `
               <article class="editorial-card bg-white rounded-2xl p-6 border border-[#e5dfd5] flex flex-col justify-between">
                 <div>
@@ -565,7 +565,7 @@
                 <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
                   <div>
                     <span class="block text-[11px] text-slate-400 font-semibold uppercase">From</span>
-                    <span class="font-mono-num text-base font-bold text-navy-900">${window.formatPrice(svc.basePriceUsd)}<span class="text-xs font-normal text-slate-500">${unitSuffix}</span></span>
+                    <span class="font-mono-num text-base font-bold text-navy-900">${window.formatPrice(svc.basePriceLkr)}<span class="text-xs font-normal text-slate-500">${unitSuffix}</span></span>
                   </div>
                   <a href="order.html?service=${svc.id}" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-navy-800 hover:bg-gold-500 hover:text-navy-950 text-white text-xs font-bold transition">
                     <span>Order Now</span>

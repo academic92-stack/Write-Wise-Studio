@@ -56,7 +56,7 @@
 
     // Populate dropdowns
     elService.innerHTML = window.WWS_SERVICES.map(
-      (s) => `<option value="${s.id}">${s.name} — from ${window.formatPrice(s.basePriceUsd)}</option>`
+      (s) => `<option value="${s.id}">${s.name} — from ${window.formatPrice(s.basePriceLkr)}</option>`
     ).join("");
 
     elLevel.innerHTML = window.WWS_LEVELS.map(
@@ -87,10 +87,13 @@
 
     function syncServiceUnits(keepParam) {
       const svc = window.WWS_SERVICES.find((s) => s.id === elService.value) || window.WWS_SERVICES[0];
+      const step = svc.stepUnits || 1;
       elUnits.min = svc.minUnits;
       elUnits.max = svc.maxUnits;
+      elUnits.step = step;
       elUnitsRange.min = svc.minUnits;
       elUnitsRange.max = svc.maxUnits;
+      elUnitsRange.step = step;
 
       const paramUnits = keepParam ? parseInt(params.get("units"), 10) : NaN;
       const initialVal = !isNaN(paramUnits)
@@ -108,23 +111,20 @@
       const urg = window.WWS_URGENCY.find((u) => u.id === elUrgency.value) || window.WWS_URGENCY[0];
       const units = Math.min(svc.maxUnits, Math.max(svc.minUnits, parseInt(elUnits.value || svc.defaultUnits, 10)));
 
-      const baseUsd = Math.round(svc.basePriceUsd * units * lvl.multiplier * urg.multiplier);
+      const baseLkr = window.calculateServiceQuoteLkr(svc, units, lvl.multiplier, urg.multiplier);
       const selectedAddons = [];
-      let addonsUsd = 0;
+      let addonsLkr = 0;
 
       document.querySelectorAll('input[name="addons"]:checked').forEach((cb) => {
         const addon = window.WWS_ADDONS.find((a) => a.id === cb.value);
         if (addon) {
           selectedAddons.push(addon.label);
-          addonsUsd += addon.priceUsd;
+          addonsLkr += addon.priceLkr;
         }
       });
 
-      const totalUsd = baseUsd + addonsUsd;
-
-      const unitWord =
-        svc.unitType === "slide" ? "Slides" : svc.unitType === "package" ? "Package(s)" : "Pages";
-      const approxWords = svc.unitType === "page" ? ` (~${(units * 275).toLocaleString()} words)` : "";
+      const totalLkr = baseLkr + addonsLkr;
+      const unitDisplay = window.formatServiceVolume(svc, units);
 
       return {
         refId,
@@ -132,10 +132,10 @@
         lvl,
         urg,
         units,
-        unitDisplay: `${units} ${unitWord}${approxWords}`,
-        baseUsd,
-        addonsUsd,
-        totalUsd,
+        unitDisplay,
+        baseLkr,
+        addonsLkr,
+        totalLkr,
         selectedAddons,
         citation: elCitation ? elCitation.value : "APA 7th",
         subject: elSubject ? elSubject.value.trim() : "",
@@ -153,8 +153,8 @@
 
       if (elUnitsMeta) {
         elUnitsMeta.textContent =
-          state.svc.unitType === "page"
-            ? `Approx. ${(state.units * 275).toLocaleString()} words (double-spaced)`
+          state.svc.unitType === "words"
+            ? `${state.units.toLocaleString("en-US")} words (approx. ${Math.max(1, Math.round(state.units / 275))} pages)`
             : state.svc.unitType === "slide"
             ? `${state.units} slides + speaker notes included`
             : `${state.units} tailored document package`;
@@ -164,9 +164,9 @@
       if (sumLevel) sumLevel.textContent = state.lvl.label;
       if (sumVolume) sumVolume.textContent = state.unitDisplay;
       if (sumDeadline) sumDeadline.textContent = state.urg.label;
-      if (sumBase) sumBase.textContent = window.formatPrice(state.baseUsd);
-      if (sumAddons) sumAddons.textContent = state.addonsUsd > 0 ? window.formatPrice(state.addonsUsd) : "None";
-      if (sumTotal) sumTotal.textContent = window.formatPrice(state.totalUsd);
+      if (sumBase) sumBase.textContent = window.formatPrice(state.baseLkr);
+      if (sumAddons) sumAddons.textContent = state.addonsLkr > 0 ? window.formatPrice(state.addonsLkr) : "None";
+      if (sumTotal) sumTotal.textContent = window.formatPrice(state.totalLkr);
     }
 
     function formatOrderText(state) {
@@ -182,7 +182,7 @@
         `Subject / Discipline: ${state.subject || "Not specified"}`,
         `Topic / Title: ${state.topic || "Not specified"}`,
         `Add-ons: ${state.selectedAddons.length ? state.selectedAddons.join(", ") : "None"}`,
-        `Estimated Quote: ${window.formatPrice(state.totalUsd)} ($${state.totalUsd} USD)`,
+        `Estimated Quote: Rs. ${state.totalLkr.toLocaleString("en-US")} ($${(state.totalLkr / window.WWS_CONFIG.lkrRate).toFixed(2)} USD)`,
         `----------------------------------------`,
         `Client Name: ${state.name || "Not provided"}`,
         `Client Email: ${state.email || "Not provided"}`,
@@ -234,7 +234,7 @@
     document.addEventListener("wws:currencyChanged", () => {
       const currentSvc = elService.value;
       elService.innerHTML = window.WWS_SERVICES.map(
-        (s) => `<option value="${s.id}">${s.name} — from ${window.formatPrice(s.basePriceUsd)}</option>`
+        (s) => `<option value="${s.id}">${s.name} — from ${window.formatPrice(s.basePriceLkr)}</option>`
       ).join("");
       elService.value = currentSvc;
       updateSummary();

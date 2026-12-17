@@ -3,19 +3,35 @@
  */
 
 (function () {
-  const CURRENCY_KEY = "wws_currency";
+  const CURRENCY_KEY = "wws_currency_v2";
 
   window.WWS_STATE = {
-    currency: localStorage.getItem(CURRENCY_KEY) || "USD",
+    currency: localStorage.getItem(CURRENCY_KEY) || "LKR",
   };
 
-  window.formatPrice = function (usdAmount) {
-    const num = Number(usdAmount) || 0;
-    if (window.WWS_STATE.currency === "LKR") {
-      const lkr = Math.round((num * window.WWS_CONFIG.lkrRate) / 50) * 50;
-      return "Rs. " + lkr.toLocaleString("en-US");
+  window.formatPrice = function (lkrAmount) {
+    const num = Number(lkrAmount) || 0;
+    if (window.WWS_STATE.currency === "USD") {
+      const usd = num / window.WWS_CONFIG.lkrRate;
+      const formatted = usd.toFixed(2).replace(/\.00$/, "");
+      return "$" + formatted;
     }
-    return "$" + (Number.isInteger(num) ? num : num.toFixed(2));
+    return "Rs. " + Math.round(num).toLocaleString("en-US");
+  };
+
+  window.calculateServiceQuoteLkr = function (svc, units, levelMultiplier, urgencyMultiplier) {
+    const unitFactor = svc.unitType === "words" ? units / 1000 : units;
+    return Math.round((svc.basePriceLkr * unitFactor * levelMultiplier * urgencyMultiplier) / 50) * 50;
+  };
+
+  window.formatServiceVolume = function (svc, units) {
+    if (svc.unitType === "words") {
+      return `${units.toLocaleString("en-US")} words`;
+    }
+    if (svc.unitType === "slide") {
+      return `${units} slides`;
+    }
+    return `${units} ${units === 1 ? "package" : "packages"}`;
   };
 
   window.setCurrency = function (currency) {
@@ -35,12 +51,12 @@
       btn.classList.toggle("hover:text-slate-900", !active);
     });
 
-    document.querySelectorAll("[data-usd-price]").forEach((el) => {
-      const usd = parseFloat(el.getAttribute("data-usd-price"));
+    document.querySelectorAll("[data-lkr-price]").forEach((el) => {
+      const lkr = parseFloat(el.getAttribute("data-lkr-price"));
       const prefix = el.getAttribute("data-price-prefix") || "";
       const suffix = el.getAttribute("data-price-suffix") || "";
-      if (!isNaN(usd)) {
-        el.textContent = prefix + window.formatPrice(usd) + suffix;
+      if (!isNaN(lkr)) {
+        el.textContent = prefix + window.formatPrice(lkr) + suffix;
       }
     });
   }
@@ -168,6 +184,7 @@
       const svc = window.WWS_SERVICES.find((s) => s.id === serviceSelect.value) || window.WWS_SERVICES[0];
       unitsInput.min = svc.minUnits;
       unitsInput.max = svc.maxUnits;
+      unitsInput.step = svc.stepUnits || 1;
       unitsInput.value = svc.defaultUnits;
       unitsLabel.textContent = svc.unitLabel;
     }
@@ -178,12 +195,10 @@
       const urg = window.WWS_URGENCY.find((u) => u.id === urgencySelect.value) || window.WWS_URGENCY[0];
       const units = Math.max(svc.minUnits, parseInt(unitsInput.value || svc.defaultUnits, 10));
 
-      const unitWord = svc.unitType === "slide" ? "slides" : svc.unitType === "package" ? "pkg" : "pages";
-      const approxWords = svc.unitType === "page" ? ` (~${(units * 275).toLocaleString()} words)` : "";
-      unitsValue.textContent = `${units} ${unitWord}${approxWords}`;
+      unitsValue.textContent = window.formatServiceVolume(svc, units);
 
-      const totalUsd = Math.round(svc.basePriceUsd * units * lvl.multiplier * urg.multiplier);
-      priceDisplay.textContent = window.formatPrice(totalUsd);
+      const totalLkr = window.calculateServiceQuoteLkr(svc, units, lvl.multiplier, urg.multiplier);
+      priceDisplay.textContent = window.formatPrice(totalLkr);
 
       const params = new URLSearchParams({
         service: svc.id,

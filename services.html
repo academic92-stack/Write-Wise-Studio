@@ -183,7 +183,7 @@
         );
 
         container.innerHTML = list.map((svc) => {
-          const unitSuffix = svc.unitType === "slide" ? "/slide" : svc.unitType === "package" ? "/package" : "/page (275 words)";
+          const unitSuffix = svc.unitType === "slide" ? "/slide" : svc.unitType === "package" ? "/package" : "/1,000 words";
           return `
             <article id="${svc.id}" class="bg-white rounded-3xl border border-[#e5dfd5] overflow-hidden shadow-sm hover:shadow-xl transition grid lg:grid-cols-12">
               <div class="lg:col-span-4 img-frame relative min-h-[220px]">
@@ -213,7 +213,7 @@
                 <div class="mt-7 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
                   <div>
                     <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold block">Starting Rate</span>
-                    <span class="font-mono-num text-2xl font-bold text-navy-900">${window.formatPrice(svc.basePriceUsd)}</span>
+                    <span class="font-mono-num text-2xl font-bold text-navy-900">${window.formatPrice(svc.basePriceLkr)}</span>
                     <span class="text-xs text-slate-500">${unitSuffix}</span>
                   </div>
                   <div class="flex flex-wrap gap-3">
